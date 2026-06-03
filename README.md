@@ -2,7 +2,8 @@
 
 ![Codex Status overview](docs/images/codex-status-overview.svg)
 
-[Buy me a coffee](https://www.buymeacoffee.com/sluggyly1991)
+<a href="https://www.buymeacoffee.com/sluggyly1991" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
+
 
 Codex Status is a Home Assistant custom integration that exposes local OpenAI Codex CLI account usage as Home Assistant entities.
 
