@@ -2,6 +2,8 @@
 
 ![Codex Status overview](docs/images/codex-status-overview.svg)
 
+[Buy me a coffee](https://www.buymeacoffee.com/sluggyly1991)
+
 Codex Status is a Home Assistant custom integration that exposes local OpenAI Codex CLI account usage as Home Assistant entities.
 
 The integration reads Codex account rate limits through the local Codex app-server API:
@@ -65,6 +67,8 @@ An OpenAI Platform API key is not enough for the 5h and weekly ChatGPT/Codex pla
 5. Install **Codex Status**.
 6. Restart Home Assistant.
 7. Add **Codex Status** from **Settings > Devices & services > Add integration**.
+
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=sluggyly1991&repository=ha-codex-status)
 
 ## Manual installation
 
