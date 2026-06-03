@@ -1,0 +1,59 @@
+{
+  "title": "Codex Status",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Codex Status einrichten",
+        "description": "Die Integration startet lokal Codex, sendet /status und liest die Limits aus. Optional kann ein Installationsbutton für npm aktiviert werden.",
+        "data": {
+          "name": "Name",
+          "codex_bin": "Codex-Befehl oder voller Pfad",
+          "npm_bin": "npm-Befehl oder voller Pfad",
+          "scan_interval": "Aktualisierungsintervall in Sekunden",
+          "timeout": "Timeout in Sekunden",
+          "enable_install_button": "Installationsbutton anzeigen"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Codex Status ist bereits eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Codex Status Optionen",
+        "data": {
+          "codex_bin": "Codex-Befehl oder voller Pfad",
+          "npm_bin": "npm-Befehl oder voller Pfad",
+          "scan_interval": "Aktualisierungsintervall in Sekunden",
+          "timeout": "Timeout in Sekunden",
+          "enable_install_button": "Installationsbutton anzeigen"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "five_hour_remaining_percent": { "name": "5h verbleibend" },
+      "five_hour_used_percent": { "name": "5h genutzt" },
+      "weekly_remaining_percent": { "name": "Weekly verbleibend" },
+      "weekly_used_percent": { "name": "Weekly genutzt" },
+      "five_hour_reset": { "name": "5h Reset" },
+      "weekly_reset": { "name": "Weekly Reset" },
+      "account": { "name": "Account" },
+      "plan": { "name": "Plan" },
+      "model": { "name": "Model" },
+      "version": { "name": "Version" },
+      "codex_path": { "name": "Codex Pfad" },
+      "codex_version": { "name": "Installierte Codex Version" },
+      "login_status": { "name": "Login Status" },
+      "npm_path": { "name": "npm Pfad" }
+    },
+    "button": {
+      "refresh": { "name": "Aktualisieren" },
+      "check_installation": { "name": "Installation prüfen" },
+      "install_codex": { "name": "Codex installieren" }
+    }
+  }
+}

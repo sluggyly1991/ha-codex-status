@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Docker setup for Codex Status</title>
+  <desc id="desc">Diagram showing Home Assistant container with Codex CLI and a persistent .codex volume.</desc>
+  <rect width="1200" height="520" fill="#f8fafc"/>
+  <text x="64" y="76" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#0f172a">Recommended Docker setup</text>
+  <text x="64" y="118" font-family="Arial, sans-serif" font-size="22" fill="#475569">Install Codex CLI inside the same container that runs Home Assistant.</text>
+
+  <rect x="84" y="174" width="450" height="248" rx="16" fill="#111827"/>
+  <text x="126" y="228" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#f8fafc">Home Assistant container</text>
+  <rect x="126" y="268" width="172" height="52" rx="8" fill="#10b981"/>
+  <text x="152" y="302" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#052e16">nodejs + npm</text>
+  <rect x="326" y="268" width="154" height="52" rx="8" fill="#38bdf8"/>
+  <text x="362" y="302" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#082f49">codex</text>
+  <rect x="126" y="350" width="354" height="34" rx="6" fill="#334155"/>
+  <text x="148" y="373" font-family="Arial, sans-serif" font-size="17" fill="#e2e8f0">codex app-server --listen stdio://</text>
+
+  <path d="M556 304 H700" stroke="#10b981" stroke-width="8" stroke-linecap="round"/>
+  <path d="M700 304 l-22 -16 v32 z" fill="#10b981"/>
+
+  <rect x="730" y="188" width="386" height="220" rx="16" fill="#e2e8f0"/>
+  <text x="772" y="244" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#0f172a">Persistent auth volume</text>
+  <text x="772" y="292" font-family="Arial, sans-serif" font-size="22" fill="#334155">/root/.codex</text>
+  <text x="772" y="330" font-family="Arial, sans-serif" font-size="19" fill="#475569">Keep Codex login across rebuilds</text>
+  <rect x="772" y="354" width="292" height="34" rx="6" fill="#cbd5e1"/>
+  <text x="792" y="377" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">/mnt/homeassistant/codex:/root/.codex</text>
+</svg>

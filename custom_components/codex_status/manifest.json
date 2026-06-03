@@ -1,0 +1,11 @@
+{
+  "domain": "ha_codex_status",
+  "name": "Codex Status",
+  "version": "0.6.0",
+  "documentation": "https://github.com/sluggyly1991/ha-codex-status",
+  "issue_tracker": "https://github.com/sluggyly1991/ha-codex-status/issues",
+  "requirements": [],
+  "codeowners": ["@sluggyly1991"],
+  "config_flow": true,
+  "iot_class": "local_polling"
+}

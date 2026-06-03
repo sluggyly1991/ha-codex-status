@@ -1,0 +1,11 @@
+refresh:
+  name: Refresh
+  description: Refresh Codex Status immediately.
+
+check_installation:
+  name: Check installation
+  description: Check whether Codex CLI, npm and login status are available.
+
+install_codex:
+  name: Install Codex CLI
+  description: Try to install Codex CLI via npm install -g @openai/codex. This only works if npm and permissions are available.
