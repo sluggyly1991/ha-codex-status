@@ -1,5 +1,5 @@
 {
-  "domain": "ha_codex_status",
+  "domain": "codex_status",
   "name": "Codex Status",
   "version": "0.6.0",
   "documentation": "https://github.com/sluggyly1991/ha-codex-status",

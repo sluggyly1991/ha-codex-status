@@ -4,6 +4,7 @@ from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import Platform
 from homeassistant.core import HomeAssistant, ServiceCall
 from homeassistant.exceptions import HomeAssistantError
+from homeassistant.helpers import config_validation as cv
 
 from .const import (
     DOMAIN,
@@ -15,6 +16,7 @@ from .coordinator import CodexStatusCoordinator
 from .install import check_installation, install_codex_with_npm
 
 PLATFORMS: list[Platform] = [Platform.SENSOR, Platform.BUTTON]
+CONFIG_SCHEMA = cv.empty_config_schema(DOMAIN)
 
 
 async def async_setup(hass: HomeAssistant, config: dict) -> bool:
